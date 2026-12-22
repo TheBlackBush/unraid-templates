@@ -1,24 +1,14 @@
+<?xml version="1.0"?>
 <CommunityApplications>
-  <!-- Required profile -->
-  <Profile>
-    Describe what users will find in this repository, which apps or plugins you maintain, and where they should go for support.  Markdown supported
-  </Profile>
-  <!-- Optional icon -->
-  <Icon>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/main/icon.svg</Icon>
-  <!-- Optional web page -->
-  <WebPage>https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME</WebPage>
-  <!-- Optional support and donation links -->
-  <Forum>https://forums.unraid.net/topic/YOUR_SUPPORT_TOPIC</Forum>
-  <!-- Optional Discord link -->
-  <Discord>https://discord.gg/YOUR_INVITE_CODE</Discord>
-  <!-- Optional donation link -->
-  <DonateLink>https://github.com/sponsors/YOUR_GITHUB_USERNAME</DonateLink>
-  <!-- Optional donation text -->
-  <DonateText>Support this project</DonateText>
-  <!-- Optional photos -->
-  <Photo>URL to any photos</Photo>
-  <!-- You can add multiple photos by adding multiple <Photo> tags -->
-  <!-- Optional videos -->
-  <Video>URL to any video.  Youtube URLs are recommended</Video>
-  <!-- You can add multiple videos by adding multiple <Video> tags -->
+  <Profile>Unraid templates for the Docker apps maintained by TheBlackBush.
+
+NPMpro: a reverse proxy with a web UI. Add your domains, point them at your services and get HTTPS certificates, without writing nginx configs. A hardened fork of Nginx Proxy Manager.
+
+bambulab-metrics-exporter: a Prometheus exporter for Bambu Lab 3D printers, on your LAN or through Bambu Cloud, with a ready-made Grafana dashboard. It only reads and never controls the printer. Community project, not affiliated with Bambu Lab.
+
+For help or to report a problem, open an issue in the GitHub repository of the app.</Profile>
+  <Icon>https://github.com/TheBlackBush.png</Icon>
+  <WebPage>https://github.com/TheBlackBush/unraid-templates</WebPage>
+  <DonateText>Support the projects on Ko-fi</DonateText>
+  <DonateLink>https://ko-fi.com/M4M11W3R7J</DonateLink>
 </CommunityApplications>

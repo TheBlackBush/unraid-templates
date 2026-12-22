@@ -1,2 +1,15 @@
 .DS_Store
 Thumbs.db
+
+# Local tooling
+.claude/
+.claude-flow/
+.superpowers/
+.swarm/
+.hive-mind/
+.codex/
+.cursor/
+.mcp.json
+agentdb.rvf
+agentdb.rvf.lock
+ruvector.db

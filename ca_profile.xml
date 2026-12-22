@@ -4,11 +4,12 @@
 
 NPMpro: a reverse proxy with a web UI. Add your domains, point them at your services and get HTTPS certificates, without writing nginx configs. A hardened fork of Nginx Proxy Manager.
 
-bambulab-metrics-exporter: a Prometheus exporter for Bambu Lab 3D printers, on your LAN or through Bambu Cloud, with a ready-made Grafana dashboard. It only reads and never controls the printer. Community project, not affiliated with Bambu Lab.
+bambulab-metrics-exporter: a Prometheus exporter for Bambu Lab 3D printers (X1, P1, P2S, A1, A2L, X2D, H2 series and H3C), on your LAN or through Bambu Cloud, with a ready-made Grafana dashboard. It only reads and never controls the printer. Community project, not affiliated with Bambu Lab.
 
 For help or to report a problem, open an issue in the GitHub repository of the app.</Profile>
   <Icon>https://github.com/TheBlackBush.png</Icon>
   <WebPage>https://github.com/TheBlackBush/unraid-templates</WebPage>
+  <Photo>https://raw.githubusercontent.com/TheBlackBush/bambulab_metrics_exporter/main/docs/brand/png/social-preview-1280x640.png</Photo>
   <DonateText>Support the projects on Ko-fi</DonateText>
   <DonateLink>https://ko-fi.com/M4M11W3R7J</DonateLink>
 </CommunityApplications>

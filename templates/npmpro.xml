@@ -6,7 +6,7 @@
   <Network>bridge</Network>
   <Privileged>false</Privileged>
   <Shell>bash</Shell>
-  <Support>https://github.com/TheBlackBush/NPMpro/issues</Support>
+  <Support>https://forums.unraid.net/topic/201703-support-npmpro-reverse-proxy-with-a-web-ui/</Support>
   <Project>https://github.com/TheBlackBush/NPMpro</Project>
   <ReadMe>https://github.com/TheBlackBush/NPMpro/wiki/Installation-on-Unraid</ReadMe>
   <Overview>NPMpro is a reverse proxy with a web UI: add your domains, point them at your services and get HTTPS certificates, without writing nginx configs. It is a hardened fork of Nginx Proxy Manager with HTTP/3, CrowdSec, OIDC sign-in, traffic statistics and backups, in one image.

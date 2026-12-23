@@ -20,7 +20,7 @@ My Docker apps for [Unraid](https://unraid.net/), ready to install as Community 
 
 A reverse proxy with a web UI: add your domains, point them at your services and get HTTPS certificates, without writing nginx configs. A hardened fork of Nginx Proxy Manager with HTTP/3, CrowdSec, OIDC sign-in, traffic statistics and backups.
 
-[Project](https://github.com/TheBlackBush/NPMpro) | [Unraid guide](https://github.com/TheBlackBush/NPMpro/wiki/Installation-on-Unraid) | [Issues](https://github.com/TheBlackBush/NPMpro/issues) | [Template](templates/npmpro.xml)
+[Project](https://github.com/TheBlackBush/NPMpro) | [Unraid guide](https://github.com/TheBlackBush/NPMpro/wiki/Installation-on-Unraid) | [Support thread](https://forums.unraid.net/topic/201703-support-npmpro-reverse-proxy-with-a-web-ui/) | [Issues](https://github.com/TheBlackBush/NPMpro/issues) | [Template](templates/npmpro.xml)
 
 ### bambulab-metrics-exporter
 
@@ -50,7 +50,7 @@ These commands overwrite a saved template of the same name. If the app is alread
 
 ## Support
 
-Open an issue in the repository of the app (linked above). Use the issues of this repository only for problems with a template itself.
+Ask in the support thread of the app if it has one, or open an issue in its repository (both linked above). Use the issues of this repository only for problems with a template itself.
 
 ## License
 
